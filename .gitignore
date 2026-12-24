@@ -10,3 +10,4 @@ target/
 # working tree rather than target/, so it would otherwise show up as untracked
 # noise after anyone reproduces that job locally.
 deptree.txt
+.specify/
